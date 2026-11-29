@@ -48,12 +48,12 @@ Total: **95,573** lines of code across **173** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 9 | 1 | 0 | 0 | 9 |
-| last60d | 2026-09-29 | 1 | 28 | 2 | 4 | 4 | 29 |
-| 90d | 2026-08-30 | 2 | 40 | 2 | 10 | 4 | 40 |
-| last180d | 2026-06-01 | 5 | 74 | 2 | 19 | 4 | 77 |
-| 360d | 2025-12-03 | 9 | 106 | 2 | 24 | 5 | 116 |
-| last720d | 2024-12-08 | 31 | 198 | 2 | 100 | 11 | 291 |
+| 30d | 2026-10-30 | 0 | 9 | 1 | 0 | 0 | 2 |
+| last60d | 2026-09-30 | 1 | 27 | 2 | 4 | 4 | 26 |
+| 90d | 2026-08-31 | 2 | 40 | 2 | 10 | 4 | 40 |
+| last180d | 2026-06-02 | 5 | 74 | 2 | 19 | 4 | 74 |
+| 360d | 2025-12-04 | 9 | 106 | 2 | 24 | 5 | 112 |
+| last720d | 2024-12-09 | 31 | 198 | 2 | 100 | 11 | 291 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for feluda lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:33:49Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:09:49Z._
