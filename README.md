@@ -38,7 +38,7 @@ Total: **95,573** lines of code across **173** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 484 · **Forks**: 37 · **Open issues**: 111 · **Contributors**: 17
+- **Stars**: 484 · **Forks**: 36 · **Open issues**: 111 · **Contributors**: 17
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **95,573** lines of code across **173** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 7 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-02 | 1 | 26 | 2 | 4 | 4 | 26 |
-| 90d | 2026-09-02 | 2 | 40 | 2 | 10 | 4 | 40 |
-| last180d | 2026-06-04 | 5 | 73 | 2 | 19 | 4 | 74 |
-| 360d | 2025-12-06 | 9 | 105 | 2 | 23 | 5 | 112 |
-| last720d | 2024-12-11 | 31 | 198 | 2 | 100 | 11 | 291 |
+| 30d | 2026-11-02 | 0 | 6 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-03 | 1 | 26 | 2 | 4 | 4 | 26 |
+| 90d | 2026-09-03 | 2 | 40 | 2 | 10 | 4 | 40 |
+| last180d | 2026-06-05 | 5 | 72 | 2 | 19 | 4 | 74 |
+| 360d | 2025-12-07 | 9 | 104 | 2 | 23 | 5 | 112 |
+| last720d | 2024-12-12 | 31 | 198 | 2 | 100 | 11 | 291 |
 
 ## Release assets
 
@@ -64,6 +64,14 @@ Total: **95,573** lines of code across **173** files in the top 5 languages.
 | [feluda-v1.18.0-x86_64.deb](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-x86_64.deb) | 5.6 MiB | `other` |
 | [feluda-v1.18.0-x86_64.rpm](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-x86_64.rpm) | 8.2 MiB | `other` |
 
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/feluda). **4** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.18.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for feluda lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `feluda` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +81,4 @@ Install metadata for feluda lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:00:11Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:45:40Z._
