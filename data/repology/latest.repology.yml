@@ -7,7 +7,7 @@
   status: outdated
   summary: Detect license usage restrictions in your project
   maintainers:
-    - lmartinez-mirror@aur
+    - lmartinez-dev@aur
   licenses:
     - MIT
 - repo: aur
@@ -27,7 +27,7 @@
   binname: feluda
   visiblename: textproc/feluda
   version: 1.18.0
-  origversion: null
+  origversion: 1.18.0_1
   status: newest
   summary: Detect license usage restrictions in a project
   maintainers:
