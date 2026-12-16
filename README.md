@@ -48,12 +48,12 @@ Total: **95,573** lines of code across **173** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-16 | 1 | 21 | 3 | 4 | 5 | 21 |
-| 90d | 2026-09-16 | 2 | 34 | 3 | 7 | 5 | 34 |
-| last180d | 2026-06-18 | 5 | 68 | 3 | 19 | 5 | 68 |
-| 360d | 2025-12-20 | 9 | 103 | 3 | 22 | 6 | 111 |
-| last720d | 2024-12-25 | 31 | 198 | 3 | 100 | 12 | 291 |
+| 30d | 2026-11-16 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-17 | 1 | 21 | 3 | 4 | 5 | 21 |
+| 90d | 2026-09-17 | 2 | 34 | 3 | 7 | 5 | 34 |
+| last180d | 2026-06-19 | 5 | 68 | 3 | 19 | 5 | 68 |
+| 360d | 2025-12-21 | 9 | 103 | 3 | 22 | 6 | 111 |
+| last720d | 2024-12-26 | 31 | 198 | 3 | 100 | 12 | 291 |
 
 ## Release assets
 
@@ -64,14 +64,6 @@ Total: **95,573** lines of code across **173** files in the top 5 languages.
 | [feluda-v1.18.0-x86_64.deb](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-x86_64.deb) | 5.6 MiB | `other` |
 | [feluda-v1.18.0-x86_64.rpm](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-x86_64.rpm) | 8.2 MiB | `other` |
 
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/feluda). **4** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.18.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for feluda lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `feluda` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +73,4 @@ Install metadata for feluda lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:27:01Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:00:15Z._
