@@ -14,11 +14,11 @@ x install feluda
 
 ## Code insight
 
-Total: **95,573** lines of code across **173** files in the top 5 languages.
+Total: **95,570** lines of code across **173** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 48,724 | 2,331 | 6,026 | 82 |
+| Rust | 48,721 | 2,331 | 6,025 | 82 |
 | Svg | 18,640 | 310 | 0 | 21 |
 | Json | 18,571 | 0 | 0 | 14 |
 | ReStructuredText | 5,974 | 0 | 2,131 | 37 |
@@ -33,7 +33,7 @@ Total: **95,573** lines of code across **173** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.18.0` (2026-10-25)
-- **Last commit**: 2026-11-11
+- **Last commit**: 2026-12-19
 - **Assets in release**: 4
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **95,573** lines of code across **173** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 198 · **Open PRs**: 3 · **Closed issues**: 100 · **Open issues**: 12 · **Commits**: 291
+- **Releases**: 31 · **Merged PRs**: 200 · **Open PRs**: 2 · **Closed issues**: 100 · **Open issues**: 12 · **Commits**: 293
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-20 | 1 | 20 | 3 | 4 | 5 | 21 |
-| 90d | 2026-09-20 | 2 | 34 | 3 | 7 | 5 | 34 |
-| last180d | 2026-06-22 | 5 | 66 | 3 | 18 | 5 | 68 |
-| 360d | 2025-12-24 | 9 | 103 | 3 | 22 | 6 | 111 |
-| last720d | 2024-12-29 | 31 | 198 | 3 | 100 | 12 | 291 |
+| 30d | 2026-11-20 | 0 | 2 | 0 | 0 | 1 | 2 |
+| last60d | 2026-10-21 | 1 | 17 | 1 | 0 | 1 | 12 |
+| 90d | 2026-09-21 | 2 | 34 | 2 | 4 | 5 | 33 |
+| last180d | 2026-06-23 | 5 | 68 | 2 | 18 | 5 | 68 |
+| 360d | 2025-12-25 | 9 | 105 | 2 | 22 | 6 | 112 |
+| last720d | 2024-12-30 | 31 | 200 | 2 | 100 | 12 | 293 |
 
 ## Release assets
 
@@ -64,14 +64,6 @@ Total: **95,573** lines of code across **173** files in the top 5 languages.
 | [feluda-v1.18.0-x86_64.deb](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-x86_64.deb) | 5.6 MiB | `other` |
 | [feluda-v1.18.0-x86_64.rpm](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-x86_64.rpm) | 8.2 MiB | `other` |
 
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/feluda). **4** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.18.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for feluda lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `feluda` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +73,4 @@ Install metadata for feluda lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:57:43Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:46:32Z._
