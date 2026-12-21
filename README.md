@@ -38,22 +38,22 @@ Total: **95,570** lines of code across **173** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 486 · **Forks**: 36 · **Open issues**: 112 · **Contributors**: 17
+- **Stars**: 486 · **Forks**: 36 · **Open issues**: 113 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 200 · **Open PRs**: 2 · **Closed issues**: 100 · **Open issues**: 12 · **Commits**: 293
+- **Releases**: 31 · **Merged PRs**: 200 · **Open PRs**: 3 · **Closed issues**: 100 · **Open issues**: 13 · **Commits**: 293
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 2 | 0 | 0 | 1 | 2 |
-| last60d | 2026-10-21 | 1 | 17 | 1 | 0 | 1 | 12 |
-| 90d | 2026-09-21 | 2 | 34 | 2 | 4 | 5 | 33 |
-| last180d | 2026-06-23 | 5 | 68 | 2 | 18 | 5 | 68 |
-| 360d | 2025-12-25 | 9 | 105 | 2 | 22 | 6 | 112 |
-| last720d | 2024-12-30 | 31 | 200 | 2 | 100 | 12 | 293 |
+| 30d | 2026-11-21 | 0 | 2 | 1 | 0 | 2 | 2 |
+| last60d | 2026-10-22 | 1 | 14 | 2 | 0 | 2 | 12 |
+| 90d | 2026-09-22 | 2 | 34 | 3 | 4 | 6 | 33 |
+| last180d | 2026-06-24 | 5 | 68 | 3 | 18 | 6 | 68 |
+| 360d | 2025-12-26 | 8 | 105 | 3 | 22 | 7 | 112 |
+| last720d | 2024-12-31 | 31 | 200 | 3 | 100 | 13 | 293 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for feluda lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:46:32Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:17:26Z._
