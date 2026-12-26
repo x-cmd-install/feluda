@@ -32,37 +32,35 @@ Total: **96,748** lines of code across **173** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.18.0` (2026-10-25)
-- **Last commit**: 2026-12-21
-- **Assets in release**: 4
+- **Latest**: `v1.19.0` (2026-12-25)
+- **Last commit**: 2026-12-25
+- **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 487 · **Forks**: 38 · **Open issues**: 114 · **Contributors**: 17
+- **Stars**: 488 · **Forks**: 39 · **Open issues**: 114 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 201 · **Open PRs**: 3 · **Closed issues**: 101 · **Open issues**: 13 · **Commits**: 294
+- **Releases**: 32 · **Merged PRs**: 203 · **Open PRs**: 4 · **Closed issues**: 101 · **Open issues**: 13 · **Commits**: 296
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 3 | 1 | 0 | 3 | 3 |
-| last60d | 2026-10-26 | 0 | 13 | 2 | 0 | 3 | 13 |
-| 90d | 2026-09-26 | 1 | 33 | 3 | 5 | 6 | 34 |
-| last180d | 2026-06-28 | 4 | 68 | 3 | 19 | 6 | 69 |
-| 360d | 2025-12-30 | 8 | 106 | 3 | 23 | 7 | 113 |
-| last720d | 2025-01-04 | 31 | 201 | 3 | 101 | 13 | 294 |
+| 30d | 2026-11-26 | 1 | 5 | 2 | 0 | 3 | 5 |
+| last60d | 2026-10-27 | 1 | 15 | 3 | 0 | 3 | 15 |
+| 90d | 2026-09-27 | 2 | 35 | 4 | 5 | 6 | 36 |
+| last180d | 2026-06-29 | 5 | 70 | 4 | 19 | 6 | 71 |
+| 360d | 2025-12-31 | 9 | 108 | 4 | 23 | 7 | 115 |
+| last720d | 2025-01-05 | 32 | 203 | 4 | 101 | 13 | 296 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [feluda-v1.18.0-aarch64.deb](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-aarch64.deb) | 5.5 MiB | `other` |
-| [feluda-v1.18.0-aarch64.rpm](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-aarch64.rpm) | 8.3 MiB | `other` |
-| [feluda-v1.18.0-x86_64.deb](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-x86_64.deb) | 5.6 MiB | `other` |
-| [feluda-v1.18.0-x86_64.rpm](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-x86_64.rpm) | 8.2 MiB | `other` |
+| [feluda-v1.19.0-aarch64.deb](https://github.com/anistark/feluda/releases/download/v1.19.0/feluda-v1.19.0-aarch64.deb) | 5.6 MiB | `other` |
+| [feluda-v1.19.0-x86_64.deb](https://github.com/anistark/feluda/releases/download/v1.19.0/feluda-v1.19.0-x86_64.deb) | 5.7 MiB | `other` |
 
 ## Improve this data
 
@@ -73,4 +71,4 @@ Install metadata for feluda lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:44:19Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:39:22Z._

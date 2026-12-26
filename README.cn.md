@@ -32,37 +32,35 @@ x install feluda
 
 ## 发布
 
-- **最新版本**: `v1.18.0` (2026-10-25)
-- **最近提交**: 2026-12-21
-- **Release 含资产**: 4 个
+- **最新版本**: `v1.19.0` (2026-12-25)
+- **最近提交**: 2026-12-25
+- **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 487 · **Fork**: 38 · **开放 issue**: 114 · **贡献者**: 17
+- **Star**: 488 · **Fork**: 39 · **开放 issue**: 114 · **贡献者**: 17
 
 ## 累计统计
 
-- **发布数**: 31 · **已合并 PR**: 201 · **开放 PR**: 3 · **已关闭 issue**: 101 · **开放 issue**: 13 · **提交数**: 294
+- **发布数**: 32 · **已合并 PR**: 203 · **开放 PR**: 4 · **已关闭 issue**: 101 · **开放 issue**: 13 · **提交数**: 296
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 3 | 1 | 0 | 3 | 3 |
-| last60d | 2026-10-26 | 0 | 13 | 2 | 0 | 3 | 13 |
-| 90d | 2026-09-26 | 1 | 33 | 3 | 5 | 6 | 34 |
-| last180d | 2026-06-28 | 4 | 68 | 3 | 19 | 6 | 69 |
-| 360d | 2025-12-30 | 8 | 106 | 3 | 23 | 7 | 113 |
-| last720d | 2025-01-04 | 31 | 201 | 3 | 101 | 13 | 294 |
+| 30d | 2026-11-26 | 1 | 5 | 2 | 0 | 3 | 5 |
+| last60d | 2026-10-27 | 1 | 15 | 3 | 0 | 3 | 15 |
+| 90d | 2026-09-27 | 2 | 35 | 4 | 5 | 6 | 36 |
+| last180d | 2026-06-29 | 5 | 70 | 4 | 19 | 6 | 71 |
+| 360d | 2025-12-31 | 9 | 108 | 4 | 23 | 7 | 115 |
+| last720d | 2025-01-05 | 32 | 203 | 4 | 101 | 13 | 296 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [feluda-v1.18.0-aarch64.deb](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-aarch64.deb) | 5.5 MiB | `other` |
-| [feluda-v1.18.0-aarch64.rpm](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-aarch64.rpm) | 8.3 MiB | `other` |
-| [feluda-v1.18.0-x86_64.deb](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-x86_64.deb) | 5.6 MiB | `other` |
-| [feluda-v1.18.0-x86_64.rpm](https://github.com/anistark/feluda/releases/download/v1.18.0/feluda-v1.18.0-x86_64.rpm) | 8.2 MiB | `other` |
+| [feluda-v1.19.0-aarch64.deb](https://github.com/anistark/feluda/releases/download/v1.19.0/feluda-v1.19.0-aarch64.deb) | 5.6 MiB | `other` |
+| [feluda-v1.19.0-x86_64.deb](https://github.com/anistark/feluda/releases/download/v1.19.0/feluda-v1.19.0-x86_64.deb) | 5.7 MiB | `other` |
 
 ## 改进这些数据
 
@@ -73,4 +71,4 @@ feluda 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T05:44:20Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T05:39:23Z._
