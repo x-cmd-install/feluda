@@ -42,18 +42,18 @@ Total: **96,748** lines of code across **173** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 203 · **Open PRs**: 4 · **Closed issues**: 101 · **Open issues**: 13 · **Commits**: 296
+- **Releases**: 32 · **Merged PRs**: 203 · **Open PRs**: 5 · **Closed issues**: 101 · **Open issues**: 13 · **Commits**: 296
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 5 | 2 | 0 | 3 | 5 |
-| last60d | 2026-10-28 | 1 | 14 | 3 | 0 | 3 | 11 |
-| 90d | 2026-09-28 | 2 | 33 | 4 | 5 | 6 | 31 |
-| last180d | 2026-06-30 | 5 | 69 | 4 | 19 | 6 | 68 |
-| 360d | 2026-01-01 | 9 | 108 | 4 | 23 | 7 | 114 |
-| last720d | 2025-01-06 | 32 | 203 | 4 | 101 | 13 | 296 |
+| 30d | 2026-11-28 | 1 | 5 | 3 | 0 | 3 | 5 |
+| last60d | 2026-10-29 | 1 | 14 | 4 | 0 | 3 | 11 |
+| 90d | 2026-09-29 | 2 | 33 | 5 | 5 | 6 | 31 |
+| last180d | 2026-07-01 | 5 | 68 | 5 | 19 | 6 | 68 |
+| 360d | 2026-01-02 | 9 | 108 | 5 | 23 | 7 | 114 |
+| last720d | 2025-01-07 | 32 | 203 | 5 | 101 | 13 | 296 |
 
 ## Release assets
 
@@ -61,6 +61,14 @@ Total: **96,748** lines of code across **173** files in the top 5 languages.
 |-------|-----:|--------|
 | [feluda-v1.19.0-aarch64.deb](https://github.com/anistark/feluda/releases/download/v1.19.0/feluda-v1.19.0-aarch64.deb) | 5.6 MiB | `other` |
 | [feluda-v1.19.0-x86_64.deb](https://github.com/anistark/feluda/releases/download/v1.19.0/feluda-v1.19.0-x86_64.deb) | 5.7 MiB | `other` |
+
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/feluda). **4** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.19.0` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +79,4 @@ Install metadata for feluda lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:30:58Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T05:59:00Z._
