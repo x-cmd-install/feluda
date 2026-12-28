@@ -14,8 +14,8 @@
   srcname: feluda-bin
   binname: feluda-bin
   visiblename: feluda-bin
-  version: 1.18.0
-  origversion: 1.18.0-1
+  version: 1.19.0
+  origversion: 1.19.0-1
   status: newest
   summary: Detect license usage restrictions in your project
   maintainers:
@@ -26,8 +26,8 @@
   srcname: textproc/feluda
   binname: feluda
   visiblename: textproc/feluda
-  version: 1.18.0
-  origversion: 1.18.0_1
+  version: 1.19.0
+  origversion: null
   status: newest
   summary: Detect license usage restrictions in a project
   maintainers:
@@ -37,7 +37,7 @@
 - repo: homebrew
   srcname: feluda
   visiblename: feluda
-  version: 1.18.0
+  version: 1.19.0
   origversion: null
   status: newest
   summary: Detect license usage restrictions in your project
@@ -78,9 +78,33 @@
   visiblename: devel/feluda
   version: 1.18.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Detect license usage restrictions in your project
   maintainers:
     - pkgsrc-users@netbsd.org
   categories:
     - devel
+- repo: vaur
+  srcname: feluda
+  binname: feluda
+  visiblename: feluda
+  version: 1.17.0
+  origversion: 1.17.0-1
+  status: outdated
+  summary: Detect license usage restrictions in your project
+  maintainers:
+    - lmartinez-dev@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: feluda-bin
+  binname: feluda-bin
+  visiblename: feluda-bin
+  version: 1.19.0
+  origversion: 1.19.0-1
+  status: newest
+  summary: Detect license usage restrictions in your project
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
