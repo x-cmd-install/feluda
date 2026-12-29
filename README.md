@@ -14,14 +14,14 @@ x install feluda
 
 ## Code insight
 
-Total: **96,748** lines of code across **173** files in the top 5 languages.
+Total: **98,426** lines of code across **175** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 49,875 | 2,384 | 6,111 | 82 |
+| Rust | 51,387 | 2,410 | 6,259 | 84 |
 | Svg | 18,640 | 310 | 0 | 21 |
 | Json | 18,571 | 0 | 0 | 14 |
-| ReStructuredText | 5,998 | 0 | 2,136 | 37 |
+| ReStructuredText | 6,007 | 0 | 2,136 | 37 |
 | Python | 1,502 | 68 | 117 | 19 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **96,748** lines of code across **173** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.19.0` (2026-12-25)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-28
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 488 · **Forks**: 39 · **Open issues**: 114 · **Contributors**: 17
+- **Stars**: 488 · **Forks**: 38 · **Open issues**: 114 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 203 · **Open PRs**: 5 · **Closed issues**: 101 · **Open issues**: 13 · **Commits**: 296
+- **Releases**: 32 · **Merged PRs**: 203 · **Open PRs**: 4 · **Closed issues**: 102 · **Open issues**: 12 · **Commits**: 297
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 5 | 3 | 0 | 3 | 5 |
-| last60d | 2026-10-29 | 1 | 14 | 4 | 0 | 3 | 11 |
-| 90d | 2026-09-29 | 2 | 33 | 5 | 5 | 6 | 31 |
-| last180d | 2026-07-01 | 5 | 68 | 5 | 19 | 6 | 68 |
-| 360d | 2026-01-02 | 9 | 108 | 5 | 23 | 7 | 114 |
-| last720d | 2025-01-07 | 32 | 203 | 5 | 101 | 13 | 296 |
+| 30d | 2026-11-29 | 1 | 6 | 3 | 1 | 2 | 6 |
+| last60d | 2026-10-30 | 1 | 15 | 4 | 1 | 2 | 12 |
+| 90d | 2026-09-30 | 2 | 32 | 4 | 6 | 5 | 32 |
+| last180d | 2026-07-02 | 5 | 68 | 4 | 20 | 5 | 69 |
+| 360d | 2026-01-03 | 9 | 108 | 4 | 24 | 6 | 115 |
+| last720d | 2025-01-08 | 32 | 203 | 4 | 102 | 12 | 297 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for feluda lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:59:00Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:56:16Z._
