@@ -1,0 +1,214 @@
+about:
+  description: "Detect license usage restrictions in your project!"
+  license: NOASSERTION
+  homepage: https://feluda.readthedocs.io
+  head: 4600cb9
+  archived: false
+  latestVersion: "v1.19.0"
+  latestRelease: "v1.19.0"
+  latestPrerelease: "v1.9.8-rc1"
+  collectedAt: 2027-01-02T05:52:14Z
+timeline:
+  created: 2025-01-03
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-25
+  lastRelease: 2026-12-25
+  lastPrerelease: 2025-08-13
+popularity:
+  star: 488
+  watcher: 3
+  fork: 57
+  release: 32
+  contributor: 35
+  pullRequest: 241
+  issue: 135
+language:
+  Rust: 2516268
+  Python: 90745
+  Shell: 27260
+  Go Template: 15696
+  Just: 13082
+totalBytes: 2663051
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 38
+    openPR: 1
+    closedIssue: 21
+    openIssue: 3
+    commit: 38
+  last60d:
+    since: 2026-11-03
+    release: 1
+    mergedPR: 43
+    openPR: 1
+    closedIssue: 21
+    openIssue: 3
+    commit: 44
+  last90d:
+    since: 2026-10-04
+    release: 2
+    mergedPR: 62
+    openPR: 2
+    closedIssue: 27
+    openIssue: 5
+    commit: 64
+  last180d:
+    since: 2026-07-06
+    release: 5
+    mergedPR: 98
+    openPR: 2
+    closedIssue: 41
+    openIssue: 5
+    commit: 101
+  last360d:
+    since: 2026-01-07
+    release: 9
+    mergedPR: 139
+    openPR: 2
+    closedIssue: 45
+    openIssue: 6
+    commit: 147
+  last720d:
+    since: 2025-01-12
+    release: 32
+    mergedPR: 235
+    openPR: 2
+    closedIssue: 123
+    openIssue: 12
+    commit: 329
+total:
+  release: 32
+  mergedPR: 235
+  openPR: 2
+  closedIssue: 123
+  openIssue: 12
+  commit: 329
+---
+path: /home/runner/.x-repo/github.com/anistark/feluda
+collectedAt: 2027-01-02T05:52:15Z
+loc:
+  Rust:
+    code: 56194
+    comments: 3947
+    blanks: 6746
+    files: 88
+  Svg:
+    code: 18640
+    comments: 310
+    blanks: 0
+    files: 21
+  Json:
+    code: 18571
+    comments: 0
+    blanks: 0
+    files: 14
+  ReStructuredText:
+    code: 6028
+    comments: 0
+    blanks: 2150
+    files: 37
+  Python:
+    code: 1502
+    comments: 68
+    blanks: 117
+    files: 19
+  Toml:
+    code: 717
+    comments: 18
+    blanks: 95
+    files: 6
+  Css:
+    code: 630
+    comments: 81
+    blanks: 103
+    files: 1
+  Sh:
+    code: 351
+    comments: 54
+    blanks: 10
+    files: 13
+  Yaml:
+    code: 186
+    comments: 7
+    blanks: 32
+    files: 2
+  JavaScript:
+    code: 182
+    comments: 13
+    blanks: 13
+    files: 2
+  Xml:
+    code: 79
+    comments: 7
+    blanks: 12
+    files: 1
+  Java:
+    code: 36
+    comments: 0
+    blanks: 10
+    files: 2
+  R:
+    code: 26
+    comments: 21
+    blanks: 6
+    files: 1
+  Go:
+    code: 20
+    comments: 1
+    blanks: 5
+    files: 1
+  CSharp:
+    code: 19
+    comments: 0
+    blanks: 3
+    files: 1
+  Cpp:
+    code: 16
+    comments: 1
+    blanks: 6
+    files: 1
+  CMake:
+    code: 15
+    comments: 3
+    blanks: 4
+    files: 1
+  MsBuild:
+    code: 13
+    comments: 0
+    blanks: 1
+    files: 1
+  C:
+    code: 12
+    comments: 1
+    blanks: 5
+    files: 1
+  Makefile:
+    code: 11
+    comments: 1
+    blanks: 6
+    files: 1
+  Ruby:
+    code: 6
+    comments: 0
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1995
+    blanks: 791
+    files: 20
+  Text:
+    code: 0
+    comments: 1640
+    blanks: 17
+    files: 7
+total:
+  code: 103540
+  comments: 11516
+  blanks: 10615
+  files: 242
+---
+
+---
